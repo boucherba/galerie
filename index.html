@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#11131a">
+<title>Galerie — Bibliothèque d’images</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header><div class="shell head"><a class="brand" href="./"><span class="mark" aria-hidden="true">▧</span> Galerie<span class="brand-dot">.</span></a><a id="repo" class="repo" hidden target="_blank" rel="noopener noreferrer">Dépôt GitHub ↗</a></div></header>
+<main class="shell">
+<section class="hero"><h1>Mes images<span class="brand-dot">.</span></h1><p>Retrouvez vos images et partagez-les en un clic.</p></section>
+<section class="toolbar" aria-label="Filtres">
+<label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Rechercher une image…" aria-label="Rechercher une image"></label>
+<select id="folder" aria-label="Filtrer par dossier"><option value="">Tous les dossiers</option></select>
+<select id="sort" aria-label="Ordre de tri"><option value="az">Nom : A — Z</option><option value="za">Nom : Z — A</option></select>
+</section>
+<div class="results"><span id="count" aria-live="polite">Chargement…</span></div>
+<section id="gallery" class="gallery" aria-label="Images"></section>
+<div id="empty" class="empty" hidden><div class="empty-icon">▧</div><h2 id="empty-title"></h2><p id="empty-text"></p></div>
+</main>
+<footer class="shell">Galerie d’images · GitHub Pages</footer>
+<dialog id="viewer"><div class="dialog-head"><div class="dialog-title"><strong id="viewer-name"></strong><small id="viewer-folder"></small></div><button id="close" class="icon-btn" aria-label="Fermer">×</button></div><div class="full-image"><img id="viewer-image" alt=""></div><div class="dialog-actions"><button id="prev" class="secondary" aria-label="Image précédente">← Précédente</button><button id="viewer-copy" class="primary">Copier le lien direct</button><a id="viewer-download" class="secondary" download>Télécharger</a><button id="next" class="secondary" aria-label="Image suivante">Suivante →</button></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
